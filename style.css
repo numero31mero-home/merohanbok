@@ -1,0 +1,103 @@
+@import url(https://fonts.googleapis.com/css?family=Open+Sans:800);
+.webgl {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  outline: none;
+  background-color: #000000;
+  cursor: move;
+  width: 100%;
+  height: 100%;
+  /* fallback if grab cursor is unsupported */
+  cursor: grab;
+  cursor: -webkit-grab;
+}
+
+#credits {
+  position: absolute;
+  bottom: 0;
+  left: 30px;
+  margin-bottom: 20px;
+  font-family: "Open Sans", sans-serif;
+  color: #544027;
+  font-size: 0.7em;
+  text-transform: uppercase;
+}
+
+#credits a {
+  color: #544027;
+}
+
+#credits a:hover {
+  color: #d3cfcf;
+}
+
+/* 모바일 제스처 충돌 방지(권장) */
+.webgl { touch-action: none; }
+
+#overlay{
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  pointer-events: none; /* 기본은 캔버스 드래그를 방해하지 않게 */
+  font-family: "Open Sans", sans-serif;
+}
+
+#overlay .brand{
+  position: absolute;
+  top: 22px;
+  left: 26px;
+  color: #eaeaea;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+#overlay .brand .logo{
+  font-size: 18px;
+  font-weight: 800;
+}
+
+#overlay .brand .sub{
+  margin-top: 6px;
+  font-size: 11px;
+  opacity: .8;
+}
+
+#overlay .cta{
+  position: absolute;
+  left: 26px;
+  bottom: 26px;
+  display: flex;
+  gap: 10px;
+  pointer-events: auto; /* 버튼만 클릭 가능 */
+}
+
+#overlay button,
+#overlay a{
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(234,234,234,.25);
+  background: rgba(0,0,0,.25);
+  color: #eaeaea;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+#overlay .primary{
+  background: rgba(234,234,234,.12);
+}
+
+#overlay .hint{
+  position: absolute;
+  right: 26px;
+  bottom: 26px;
+  color: rgba(234,234,234,.7);
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
